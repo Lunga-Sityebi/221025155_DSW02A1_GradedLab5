@@ -1,0 +1,42 @@
+body{
+    width: fit-content;
+    margin: auto;
+}
+
+h1{
+    border: 3px solid black;
+    width: fit-content;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+input, select{
+    border: 3px solid black;
+}
+
+input::first-line{
+    border: 3px solid black;
+}
+button{
+    margin: 5px;
+    border-radius: 5px;
+    background-color: green;
+    color: white;
+    padding: 5px;
+}
+
+div, span, select{
+    margin: 5px;
+}
+
+#output {
+    width: 500px;
+    height: 220px;
+    border: 1px solid orange;
+    position: relative;
+    overflow: auto;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}

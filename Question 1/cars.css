@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+}
+body{
+    width: fit-content;
+    margin: auto;
+}
+img{
+    width: 200px;
+}
+
+div{
+    margin: 5px;
+}
+
+#car-info{
+    border: 3px solid black;
+    width: 350px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    margin: 5px;   
+}
+
+h2{
+    width: 290px;
+    border: 1px solid black;
+    padding: 5px 70px;
+}
+
+h1, p#subheading{
+    margin: auto;
+    border: 3px solid black;
+    width: fit-content;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+img{
+    width: 280px;
+}
+
+div#guess-ui{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+div:not([id='car-info']){
+    width: fit-content;
+    margin: auto;
+}
+
+div:not([id='car-info']):not([id=guess-ui]) p{
+    text-align: center;
+    margin-top: 8px;
+}
+
+#correct, #total{
+    font-weight: bold;
+}
+
+p:not([id='subheading']){
+    font-size: 20px;
+}
+
+select, button{
+    font-size: 16px;
+    padding: 5px;
+}
+
+

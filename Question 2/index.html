@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mr. Surname Blender</h1>
+    <div>
+        <span>Surname:</span>
+        <input type="text" name="" id="surname" size="20">
+    </div>
+    <div>
+        <span>Font:</span>
+        <select id="font">
+            <option>Arial</option>
+            <option>Comic Sans MS</option>
+            <option>Times New Roman</option>
+        </select>
+
+        <select id="color">
+            <option>Black</option>
+            <option>Red</option>
+            <option>Blue</option>
+            <option>Green</option>
+        </select>
+
+        
+        
+    </div>
+    <div>
+        <span>Position:</span>
+        <input type="radio" id="sequential" name="pos" value="seq" checked="checked"/>Sequential
+        <input type="radio" id="random" name="pos" value="rand"/>Random
+        <input type="radio" id="reverse" name="pos" value="rev"/>Reverse
+    </div>
+
+    <div>
+        <span>Font size:</span>
+        <input type="range" min="12" value="16" id="font-size" placeholder="font-size">
+    </div>
+
+    <div>
+        <span>Letter Spacing:</span>
+        <input type="range" id="spacing" min="10" max="40" value="15">
+    </div>
+
+    <div>
+        Go: <button id="btn-blend">Blend Now</button>
+        <button id="btn-appearance">Change Appearance</button>
+    </div>
+    <div>
+        
+    </div>
+
+    <div id="output"></div>
+    <script src="main.js"></script>
+</body>
+</html>
